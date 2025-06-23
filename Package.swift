@@ -3,9 +3,9 @@
 
 import PackageDescription
 
-let version = "0.11.2"
-let checksum = "e441c14caedd15302cd04d4fd60bf7c0922c231524e64aceec8f55e42f434f00"
-let baseVersion = "0.11.2"
+let version = "1.0.0"
+let checksum = "c9c9420edacd340c2010eaefb76d7bd747efc22de3b3391252666276482d8db4"
+let baseVersion = "1.0.0"
 
 let package = Package(
     name: "AdisonOfferwallGlobalBaseUI",
