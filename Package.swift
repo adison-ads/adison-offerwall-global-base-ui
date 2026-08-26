@@ -4,7 +4,7 @@
 import PackageDescription
 
 let version = "1.3.0"
-let checksum = "94d430f4e4b0c32e2b67994559d3d8d590b444edec1ebd5fd21c3bfe653944be"
+let checksum = "84a84eb427c85d7ff533978be2e286b9c22615a31b9e11f3682c63d71cfef8cc"
 let baseVersion = "1.3.0"
 
 let package = Package(
